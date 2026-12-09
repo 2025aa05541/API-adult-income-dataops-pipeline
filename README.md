@@ -1,5 +1,22 @@
 # API-Driven Cloud Native Solutions – Assignment 1
 
+## Business Problem
+
+Identify the education and employment factors associated with income levels to help inform workforce training programs.
+
+## Group Details
+
+**Group ID:** 55
+
+The following group members are contributors authorized to commit to the `main` branch:
+
+| Name | Email 
+|---|---|
+| SHAKTHI GANESH R | 2025aa05472@wilp.bits-pilani.ac.in |
+| MOUNICA M | 2025aa05541@wilp.bits-pilani.ac.in |
+| VANMATHI M | 2025aa05692@wilp.bits-pilani.ac.in |
+| ANEESH MURALI | 2025aa05834@wilp.bits-pilani.ac.in |
+
 ## Project Overview
 
 This project implements a cloud-based Data Science and ML application using the UCI Adult Census Income dataset.
